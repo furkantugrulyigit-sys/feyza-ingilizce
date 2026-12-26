@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8">
+<title>Aybike Feyza'nın İngilizcesi</title>
+<meta name="claude:search" content="Turuncu ve pembe gün batımı temalı kişisel İngilizce öğrenme uygulaması. Kısa klasik kitaplar okunur, kelimeye dokununca Türkçesi çıkar, istenirse oyun kartlarına eklenir; şarkı sözleri satır satır çevrilir; bin kelimeyle kart, yazma ve bulmaca oynanır; İngilizce ya da Türkçe günlük tutulur. English learning app in Turkish.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#ff4f8f">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="İngilizcem">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Outfit:wght@400;500;600&family=Unbounded:wght@500;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff1e8,#2a0a1c);--ink:light-dark(#4a0d2b,#ffe9de);--bar:light-dark(#fff,#3b1029);--pink:light-dark(#d81b67,#ff7fb0)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Outfit,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Unbounded,Outfit,sans-serif;font-weight:700;line-height:1.12;margin:0;text-wrap:balance}
+button{font:inherit;color:inherit;border:0;cursor:pointer}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--pink);outline-offset:3px}
+[hidden]{display:none!important}
+.sky{position:relative;overflow:hidden;background:linear-gradient(#ff4f8f,#ff8a4c 78%);color:#fff}
+.sky>svg{position:absolute;inset:0;width:100%;height:100%}
+main{min-height:100%;padding-bottom:calc(96px + env(safe-area-inset-bottom,0px))}
+.sky .ss{inset:0 0 auto auto;width:42%;height:50%}.sky .sm{inset:auto -8px 31% auto;width:100%;height:41%}.sky .sh{inset:auto 0 0;height:54%}.sky .st{display:none;inset:auto auto 17% 3%;width:auto;height:27%}
+#home .sky{height:clamp(290px,39vh,480px);border-radius:0 0 40px 40px}
+.hello{position:absolute;left:0;right:0;top:0;padding:calc(30px + env(safe-area-inset-top,0px)) max(6vw,20px) 0;max-width:1100px;margin:auto}
+.hello p{margin:0 0 6px;font-weight:600;font-size:19px;color:#4a0d2b}
+.hello h1{font-size:clamp(32px,8.6vw,52px);color:#4a0d2b}
+.note{position:absolute;left:50%;bottom:24px;translate:-50% 0;rotate:-2deg;width:min(90%,430px);background:#fff6ec;color:#4a0d2b;font:700 clamp(22px,6.3vw,27px)/1.1 Caveat,cursive;text-align:center;padding:14px 8px;border-radius:18px;box-shadow:0 8px 0 #b8214f55}
+.cards{max-width:1100px;margin:auto;padding:18px max(4vw,16px);display:grid;gap:14px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.cards a{display:flex;flex-direction:column;border-radius:28px;padding:14px;color:#4a0d2b;transition:transform .18s}
+.cards a:active{transform:scale(.96)}
+.cards svg{width:100%;height:82px;margin-bottom:8px}
+.cards h2{font-size:clamp(16px,4.4vw,20px)}
+.cards p{margin:4px 0 0;font-size:15px;line-height:1.35}
+nav{position:fixed;z-index:2;left:50%;translate:-50% 0;bottom:calc(12px + env(safe-area-inset-bottom,0px));width:min(calc(100% - 20px),560px);display:grid;grid-template-columns:repeat(5,minmax(0,1fr));background:var(--bar);border-radius:28px;padding:7px;box-shadow:0 8px 28px #7a0f3a40}
+nav a{display:grid;justify-items:center;gap:2px;padding:7px 0;border-radius:22px;font-size:13px;font-weight:500;transition:background .2s}
+nav svg{width:25px;height:25px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+nav a[aria-current]{background:linear-gradient(120deg,#ff9a56,#ff72a3);color:#4a0d2b;font-weight:600}
+#welcome{position:fixed;inset:0;z-index:5;display:grid;align-content:end;justify-items:center;text-align:center;padding:24px 24px calc(48px + env(safe-area-inset-bottom,0px));transition:opacity .45s,transform .45s}
+#welcome:focus{outline:0}
+#welcome.out{opacity:0;transform:translateY(-30px)}
+#welcome>:not(svg){position:relative}
+#welcome h2{font:700 clamp(42px,11.5vw,68px)/1.02 Caveat,cursive;max-width:11em;color:#fff6ec;animation:up .8s .35s both}
+#welcome button{margin-top:28px;min-height:56px;padding:0 38px;border-radius:30px;background:#fff6ec;color:#4a0d2b;font-weight:600;font-size:19px;animation:up .8s .7s both}
+.moon{animation:rise 1.4s cubic-bezier(.2,.8,.3,1) both}
+.float{animation:bob 6s ease-in-out infinite alternate}
+.star{animation:tw 2.6s ease-in-out infinite alternate}.star:nth-child(2n){animation-delay:-1.3s}
+@keyframes up{from{opacity:0;transform:translateY(22px)}}
+@keyframes rise{from{transform:translateY(150px)}}
+@keyframes bob{to{transform:translateX(26px)}}
+@keyframes tw{from{opacity:.35}}
+@media(min-width:700px){.cards{grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}.cards svg{height:140px}.sky .st{display:block}.sky .sm{height:62%;right:4vw}.note{font-size:32px;width:480px;left:auto;right:6vw;translate:none}}
+@media(min-width:700px) and (max-width:900px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.cards a{flex-direction:row;flex-wrap:wrap;align-items:center;column-gap:16px}.cards svg{width:42%;margin:0}.cards div{flex:1}}
+@media(min-width:700px) and (min-height:1000px){#home .sky{height:47vh}.cards svg{height:170px}.cards h2{font-size:22px}.cards p{font-size:17px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style><link rel="stylesheet" href="diary.css"><link rel="stylesheet" href="learn.css"></head><body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<linearGradient id="gm" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fffaf0"/><stop offset="1" stop-color="#ffd9a8"/></linearGradient>
+<linearGradient id="gs" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ff9d5c"/><stop offset="1" stop-color="#f0437f"/></linearGradient>
+</defs>
+<defs><g id="stars"><g fill="#fff6ec"><circle class="star" cx="250" cy="70" r="4"/><circle class="star" cx="330" cy="150" r="3"/><circle class="star" cx="470" cy="60" r="3"/><circle class="star" cx="640" cy="60" r="4"/><circle class="star" cx="120" cy="190" r="3"/><circle class="star" cx="700" cy="180" r="3"/></g></g>
+<g id="ay"><g class="moon"><circle cx="500" cy="262" r="124" fill="#ffc48a" opacity=".45"/><circle cx="500" cy="262" r="96" fill="url(#gm)"/><g fill="#ffc998"><circle cx="468" cy="236" r="17"/><circle cx="528" cy="288" r="23"/><circle cx="536" cy="222" r="9"/><circle cx="470" cy="302" r="10"/></g></g></g>
+<g id="bulut"><g class="float" fill="#ffe1cf"><path d="M210 330q8-34 44-30 18-32 54-14 32-8 36 24 30 2 30 20H210z"/><path d="M590 372q6-26 34-22 16-24 42-10 26-4 28 18 22 2 22 14H590z" opacity=".85"/></g></g>
+<g id="tepe"><path d="M0 420q120-90 240-40t230-20 330 10v230H0z" fill="#fb6a45"/>
+<path d="M0 470q160-70 330-20t470-30v180H0z" fill="#f4487f"/>
+<path d="M0 530q200-60 420-12t380-26v108H0z" fill="#b8214f"/></g>
+<g id="agac"><g fill="#7d1240"><path d="M92 520q-34-60 0-112 34 52 0 112z"/><path d="M142 520q-24-44 0-82 24 38 0 82z"/><path d="M690 506q-36-66 0-122 36 56 0 122z"/><path d="M742 504q-24-46 0-84 24 38 0 84z"/></g>
+</g></defs></svg>
+
+<main id="home">
+<div class="sky"><svg class="ss" viewBox="0 0 800 600" preserveAspectRatio="xMidYMin slice" aria-hidden="true"><use href="#stars"/></svg>
+<svg class="sm" viewBox="190 120 480 280" preserveAspectRatio="xMaxYMax meet" aria-hidden="true"><use href="#ay"/><use href="#bulut"/></svg>
+<svg class="sh" viewBox="0 325 800 275" preserveAspectRatio="none" aria-hidden="true"><use href="#tepe"/></svg>
+<svg class="st" viewBox="60 400 110 125" aria-hidden="true"><use href="#agac"/></svg>
+<div class="hello"><p id="greet">Merhaba</p><h1>Aybike Feyza</h1></div>
+<div class="note">Abinin seni çok sevdiğini asla unutma</div></div>
+<div class="cards">
+<a href="#kitaplar" style="background:#ffb37a"><svg viewBox="0 0 160 110" aria-hidden="true"><ellipse cx="80" cy="102" rx="62" ry="6" fill="#d9703a"/><rect x="26" y="76" width="106" height="24" rx="5" fill="#b8214f"/><rect x="34" y="81" width="98" height="14" fill="#fff6ec"/><rect x="36" y="52" width="96" height="24" rx="5" fill="#ff4f8f"/><rect x="36" y="57" width="88" height="14" fill="#fff6ec"/><path d="M80 48Q58 30 28 36V8Q58 2 80 20z" fill="#fff6ec"/><path d="M80 48Q102 30 132 36V8Q102 2 80 20z" fill="#ffe0c8"/><path d="M38 18q18-2 32 8M38 27q18-2 32 8M122 18q-18-2-32 8M122 27q-18-2-32 8" stroke="#f0437f" stroke-width="3" fill="none" stroke-linecap="round"/></svg><div><h2>Kitaplar</h2><p>Bölüm bölüm oku</p></div></a>
+<a href="#sarkilar" style="background:#ff94b8"><svg viewBox="0 0 160 110" aria-hidden="true"><ellipse cx="80" cy="102" rx="62" ry="6" fill="#dc5588"/><circle cx="68" cy="54" r="46" fill="#4a0d2b"/><g fill="none" stroke="#7d1240" stroke-width="2"><circle cx="68" cy="54" r="38"/><circle cx="68" cy="54" r="30"/></g><circle cx="68" cy="54" r="18" fill="#ff8a4c"/><circle cx="68" cy="54" r="4" fill="#fff6ec"/><path d="M114 82V28l28-8v52" stroke="#fff6ec" stroke-width="7" fill="none" stroke-linejoin="round"/><ellipse cx="106" cy="83" rx="12" ry="9" fill="#fff6ec"/><ellipse cx="134" cy="74" rx="12" ry="9" fill="#fff6ec"/></svg><div><h2>Şarkılar</h2><p>Dinle, satır satır çevir</p></div></a>
+<a href="#kelimeler" style="background:#ff9fa0"><svg viewBox="0 0 160 110" aria-hidden="true"><ellipse cx="80" cy="102" rx="62" ry="6" fill="#dd6268"/><g font-family="Unbounded,sans-serif" font-weight="700" font-size="19" text-anchor="middle" fill="#4a0d2b"><rect x="14" y="36" width="31" height="31" rx="7" fill="#fff6ec"/><rect x="48" y="36" width="31" height="31" rx="7" fill="#ffd28f"/><rect x="82" y="36" width="31" height="31" rx="7" fill="#fff6ec"/><rect x="116" y="36" width="31" height="31" rx="7" fill="#fff6ec"/><rect x="48" y="2" width="31" height="31" rx="7" fill="#fff6ec"/><rect x="48" y="70" width="31" height="31" rx="7" fill="#fff6ec"/><text x="29.500" y="58">M</text><text x="63.500" y="58">O</text><text x="97.500" y="58">O</text><text x="131.500" y="58">N</text><text x="63.500" y="24">J</text><text x="63.500" y="92">Y</text></g></svg><div><h2>Kelime oyunu</h2><p>Bin kelimeyi oynayarak öğren</p></div></a>
+<a href="#gunluk" style="background:#ffc861"><svg viewBox="0 0 160 110" aria-hidden="true"><ellipse cx="80" cy="102" rx="56" ry="6" fill="#dd9430"/><rect x="38" y="6" width="80" height="94" rx="10" fill="#b8214f"/><rect x="34" y="4" width="80" height="92" rx="10" fill="#ff4f8f"/><rect x="34" y="4" width="15" height="92" rx="7" fill="#d62c6c"/><path d="M94 26a21 21 0 1 0 6 33 24 24 0 0 1-6-33z" fill="#fff6ec"/><path d="M106 88l8-20 28-46 13 8-28 46z" fill="#ff8a4c"/><path d="M106 88l8-20 13 8z" fill="#fff6ec"/></svg><div><h2>Günlüğüm</h2><p>İngilizce ya da Türkçe yaz</p></div></a>
+</div>
+<div class="wrap"><details id="move"><summary>Başka cihaza taşı</summary><p>Günlüğün, çevirilerin ve kelimelerin yalnızca bu cihazda durur. Kopyala, metni diğer cihaza gönder, orada bu kutuya yapıştırıp ekle.</p><button id="mcopy" class="btn">Hepsini kopyala</button><textarea id="mbox" aria-label="Taşınacak kayıtlar" placeholder="Kopyaladığın metni buraya yapıştır"></textarea><button id="mpaste" class="btn">Yapıştırılanları ekle</button></details></div></main>
+
+<main id="diary" hidden>
+<div id="dhome"><div class="sky dhead"><div class="wrap"><div><a class="back" href="#ana-sayfa" aria-label="Geri"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></a><h1>Aybike Feyza'nın Günlüğü</h1><button id="dnew" class="btn main">Yeni yazı</button></div><svg id="dpic" viewBox="28 0 128 110" aria-hidden="true"></svg></div></div>
+<div class="wrap"><input id="find" type="search" placeholder="Yazılarında ara" aria-label="Yazılarında ara"><div id="dlist"></div>
+</div></div>
+<div id="dedit" class="wrap" hidden><div class="bar"><button id="dback" class="back" aria-label="Geri"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><span id="saved" role="status"></span></div>
+<div class="chips" id="moods" role="group" aria-label="Bugün nasılsın?"></div>
+<div class="paper"><div class="top"><input id="ddate" type="date" aria-label="Tarih"><div class="seg" role="group" aria-label="Yazı dili"><button data-l="tr">Türkçe</button><button data-l="en">İngilizce</button></div></div>
+<input id="dtitle" aria-label="Başlık" maxlength="120"><div class="grow"><textarea id="dtext" aria-label="Günlük yazısı"></textarea></div><div class="chips" id="starts"></div></div>
+<p><button id="ddel" class="btn">Yazıyı sil</button></p></div></main>
+<div id="toast" role="status" hidden><span></span><button></button></div>
+
+<main id="books" hidden></main>
+<main id="songs" hidden></main>
+<main id="words" hidden></main>
+<div id="sheet" role="dialog" aria-label="Kelimenin anlamı" hidden></div>
+
+<nav aria-label="Menü">
+<a href="#ana-sayfa"><svg viewBox="0 0 24 24"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/></svg>Ana sayfa</a>
+<a href="#kitaplar"><svg viewBox="0 0 24 24"><path d="M12 6Q8 3 3 4v14q5-1 9 2 4-3 9-2V4q-5-1-9 2zM12 6v14"/></svg>Kitaplar</a>
+<a href="#sarkilar"><svg viewBox="0 0 24 24"><path d="M9 18V5l11-2v13"/><circle cx="6.500" cy="18" r="2.500"/><circle cx="17.500" cy="16" r="2.500"/></svg>Şarkılar</a>
+<a href="#kelimeler"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="8" rx="2"/><rect x="3" y="13" width="8" height="8" rx="2"/><path d="M14 17l2.500 2.500L21 15"/></svg>Kelimeler</a>
+<a href="#gunluk"><svg viewBox="0 0 24 24"><path d="M6 3h13v18H6zM6 3v18M3 8h3M3 16h3M10 8h5M10 12h5"/></svg>Günlük</a>
+</nav>
+
+<div id="welcome" class="sky" tabindex="-1" role="dialog" aria-modal="true" aria-label="Karşılama"><svg viewBox="0 0 800 600" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><use href="#stars"/><use href="#ay" x="-100"/><use href="#bulut" x="-20"/><use href="#tepe"/><use href="#agac"/></svg>
+<h2>Abinin seni çok sevdiğini asla unutma</h2><button id="go">Başlayalım</button></div>
+
+<script src="diary.js"></script>
+<script src="words.js"></script><script src="dict.js"></script><script src="books.js"></script><script src="songs.js"></script><script src="learn.js"></script>
+<script>{
+const $=s=>document.querySelector(s),ids={kitaplar:'#books',sarkilar:'#songs',kelimeler:'#words',gunluk:'#diary'};
+const h=new Date().getHours();
+$('#greet').textContent=h<5?'İyi geceler':h<12?'Günaydın':h<18?'İyi günler':'İyi akşamlar';
+$('#dpic').innerHTML=$('.cards a[href="#gunluk"] svg').innerHTML;
+const show=()=>{
+  const[k,...a]=location.hash.slice(1).split('-'),id=ids[k]||'#home';
+  leavePage();
+  document.querySelectorAll('main').forEach(m=>m.hidden='#'+m.id!==id);
+  $('nav').hidden=false;
+  // Sayfa true dönerse (yazı yazılan ekranlar) alt menü gizlenir
+  if(k==='gunluk')showDiary(location.hash.slice(1));else $('nav').hidden=!!(id==='#home'?pages.home():pages[k](a));
+  document.querySelectorAll('nav a').forEach(x=>x.getAttribute('href')==='#'+(ids[k]?k:'ana-sayfa')?x.setAttribute('aria-current','page'):x.removeAttribute('aria-current'));
+  scrollTo(0,0);
+};
+addEventListener('hashchange',show);show();
+// Karşılama her açılışta görünür
+const rest=[...document.querySelectorAll('main,nav')];rest.forEach(e=>e.inert=true);
+$('#go').onclick=()=>{rest.forEach(e=>e.inert=false);$('#welcome').classList.add('out');setTimeout(()=>$('#welcome').hidden=true,450)};
+$('#welcome').focus({preventScroll:true});
+// Yayınlanan sürümde internetsiz açılış ve kalıcı kayıt isteği
+if(location.hostname.endsWith('.github.io')||location.hostname==='localhost'){navigator.serviceWorker?.register('sw.js').catch(()=>{});navigator.storage?.persist?.().catch(()=>{})}
+}</script></body></html>
