@@ -136,4 +136,8 @@ $('#go').onclick=()=>{rest.forEach(e=>e.inert=false);$('#welcome').classList.add
 $('#welcome').focus({preventScroll:true});
 // Yayınlanan sürümde internetsiz açılış ve kalıcı kayıt isteği
 if(location.hostname.endsWith('.github.io')||location.hostname==='localhost'){navigator.serviceWorker?.register('sw.js').catch(()=>{});navigator.storage?.persist?.().catch(()=>{})}
+// sayaç: yalnızca "+1" gönderir. Kimlik, çerez, kayıt ya da cihaz bilgisi yollanmaz; cihazda sadece son sayılan gün tutulur.
+const say=ilk=>{if(!location.hostname.endsWith('.github.io')||navigator.webdriver)return;const g=new Date(Date.now()+108e5).toISOString().slice(0,10),yolla=k=>fetch(`https://abacus.jasoncameron.dev/hit/feyza-ingilizce-web/${k}-${g}`,{mode:'no-cors',credentials:'omit',referrerPolicy:'no-referrer',cache:'no-store'}).catch(()=>{});
+ let yeni=true;try{yeni=localStorage.getItem('ingilizce-sayac')!==g;localStorage.setItem('ingilizce-sayac',g)}catch{}if(ilk||yeni)yolla('giris');if(yeni)yolla('cihaz')};
+say(true);document.addEventListener('visibilitychange',()=>{if(!document.hidden)say(false)});
 }</script></body></html>

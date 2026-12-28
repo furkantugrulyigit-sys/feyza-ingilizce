@@ -1,5 +1,5 @@
 // Önce internetten güncel hâli alır, internet yoksa kayıtlı kopyayı açar.
-const C='ingilizce-1',FILES=['./','diary.css','learn.css','diary.js','learn.js','words.js','dict.js','books.js','songs.js','manifest.webmanifest','icon-192.png'];
+const C='ingilizce-2',FILES=['./','diary.css','learn.css','diary.js','learn.js','words.js','dict.js','books.js','songs.js','manifest.webmanifest','icon-192.png'];
 addEventListener('install',e=>e.waitUntil(caches.open(C).then(c=>c.addAll(FILES)).then(()=>skipWaiting())));
 addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith('ingilizce-')&&x!==C).map(x=>caches.delete(x)))).then(()=>clients.claim())));
 addEventListener('fetch',e=>{
